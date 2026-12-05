@@ -1,6 +1,6 @@
 {
   "_note": "캘린더 탭 이벤트 원본. 형식·갱신 규칙은 skills/catalyst-calendar/SKILL.md. date/time은 현지 날짜·시각(tz: ET=미국 동부, KST, CET, JST, PT). 한국 시간(kst)은 build_dashboard.py가 계산해 넣으므로 여기 적지 않는다. metrics[].actual은 발표 전 null, 발표 후 값을 채운다. stars(1~3)는 시장 가격 영향 순 중요도(Claude 1차 판단). 사용자가 바꾼 등급은 starRules[series]에 저장하고 같은 series의 이후 이벤트에도 적용한다.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "macroMonths": [
     "2026-11",
     "2026-12"
@@ -239,16 +239,16 @@
         {
           "label": "비농업 고용",
           "unit": "만 명",
-          "forecast": null,
+          "forecast": 8,
           "previous": null,
-          "actual": null
+          "actual": -0.6
         },
         {
           "label": "실업률",
           "unit": "%",
           "forecast": null,
           "previous": null,
-          "actual": null
+          "actual": 4.0
         }
       ],
       "source": {
@@ -257,7 +257,14 @@
       },
       "addedOn": "2026-11-24",
       "addedFrom": "월간 매크로",
-      "result": null
+      "result": {
+        "summary": "비농업 고용이 6천 명 줄어 예상(약 8만 명 증가)보다 크게 낮았고, 9·10월 합계도 7만 8천 명 하향 수정됐다. 실업률은 4.0%로 소폭 내렸지만 경제활동참가율 하락(61.8%) 영향이다.",
+        "source": {
+          "label": "BLS Employment Situation (2026년 11월)",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        "checkedOn": "2026-12-05"
+      }
     },
     {
       "id": "2026-12-09-us-fomc",
@@ -692,7 +699,14 @@
       },
       "addedOn": "2026-12-03",
       "addedFrom": "2026-12-03 스크리닝 2위 전선/전력설비",
-      "result": null
+      "result": {
+        "summary": "트럼프 대통령이 12/3(현지시간) 내무부 행사에서 BAAJA(H.R. 2347)에 서명해 법이 됐다. NEPA·청정수법·멸종위기종법을 고쳐 인허가 기한을 정하고 기존 허가 취소를 제한하는 내용이며, 상당 부분이 즉시 시행된다.",
+        "source": {
+          "label": "White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/"
+        },
+        "checkedOn": "2026-12-05"
+      }
     }
   ]
 }
