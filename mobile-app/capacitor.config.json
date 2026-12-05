@@ -3,7 +3,7 @@
   "appName": "k-투자",
   "webDir": "www",
   "server": {
-    "url": "https://kmoney-7.github.io/theme-radar/",
+    "url": "https://kmoney-7.github.io/karasks/",
     "cleartext": false
   },
   "android": {

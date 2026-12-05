@@ -1,6 +1,6 @@
 # 테마 레이더 — 안드로이드 앱 (Capacitor 래핑)
 
-이 폴더는 대시보드(`https://kmoney-7.github.io/theme-radar/`)를 안드로이드 앱 형태로 감싸는
+이 폴더는 대시보드(`https://kmoney-7.github.io/karasks/`)를 안드로이드 앱 형태로 감싸는
 Capacitor 설정만 담고 있습니다. 실제 네이티브 프로젝트(`android/`)와 빌드된 APK는 언제든
 아래 절차로 재생성할 수 있어서 git에는 올리지 않습니다(`.gitignore` 참고).
 
