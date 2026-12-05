@@ -1,0 +1,12 @@
+{
+  "appId": "com.investor.themeradar",
+  "appName": "k-투자",
+  "webDir": "www",
+  "server": {
+    "url": "https://kmoney-7.github.io/theme-radar/",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
