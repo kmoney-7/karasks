@@ -23615,6 +23615,126 @@
      ]
     }
    ]
+  },
+  "2026-12-07": {
+   "from": "2026-11-03",
+   "to": "2026-12-07",
+   "days": 25,
+   "themes": [
+    {
+     "rank": 1,
+     "theme": "양자암호/양자컴퓨팅",
+     "stocksToday": 8,
+     "top": [
+      {
+       "rank": 1,
+       "name": "엑스게이트",
+       "count": 2,
+       "sumValue": 9847,
+       "avgChange": 14.95,
+       "todayChange": 7.26,
+       "todayValue": 3913
+      },
+      {
+       "rank": 2,
+       "name": "한국정보인증",
+       "count": 2,
+       "sumValue": 3781,
+       "avgChange": 29.94,
+       "todayChange": 29.93,
+       "todayValue": 2858
+      },
+      {
+       "rank": 3,
+       "name": "드림시큐리티",
+       "count": 2,
+       "sumValue": 2736,
+       "avgChange": 4.73,
+       "todayChange": 5.42,
+       "todayValue": 815
+      }
+     ],
+     "tiedOut": [
+      "한국전자인증"
+     ]
+    },
+    {
+     "rank": 2,
+     "theme": "보안주(정보)",
+     "stocksToday": 7,
+     "top": [
+      {
+       "rank": 1,
+       "name": "지니언스",
+       "count": 6,
+       "sumValue": 16824,
+       "avgChange": 16.57,
+       "todayChange": 29.96,
+       "todayValue": 3883
+      },
+      {
+       "rank": 2,
+       "name": "안랩",
+       "count": 4,
+       "sumValue": 18742,
+       "avgChange": 13.25,
+       "todayChange": 15.81,
+       "todayValue": 2643
+      },
+      {
+       "rank": 3,
+       "name": "파수AI",
+       "count": 4,
+       "sumValue": 2206,
+       "avgChange": 20.18,
+       "todayChange": 12.29,
+       "todayValue": 561
+      }
+     ],
+     "tiedOut": []
+    },
+    {
+     "rank": 3,
+     "theme": "지주사/밸류업",
+     "stocksToday": 8,
+     "top": [
+      {
+       "rank": 1,
+       "name": "SK",
+       "count": 1,
+       "sumValue": 1860,
+       "avgChange": 7.22,
+       "todayChange": 7.22,
+       "todayValue": 1860
+      },
+      {
+       "rank": 2,
+       "name": "삼성물산",
+       "count": 1,
+       "sumValue": 1104,
+       "avgChange": 4.33,
+       "todayChange": 4.33,
+       "todayValue": 1104
+      },
+      {
+       "rank": 3,
+       "name": "GS",
+       "count": 1,
+       "sumValue": 995,
+       "avgChange": 14.75,
+       "todayChange": 14.75,
+       "todayValue": 995
+      }
+     ],
+     "tiedOut": [
+      "LG",
+      "HD현대",
+      "POSCO홀딩스",
+      "LS",
+      "원익홀딩스"
+     ]
+    }
+   ]
   }
  }
 }
