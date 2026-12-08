@@ -1,6 +1,6 @@
 {
   "_note": "캘린더 탭 이벤트 원본. 형식·갱신 규칙은 skills/catalyst-calendar/SKILL.md. date/time은 현지 날짜·시각(tz: ET=미국 동부, KST, CET, JST, PT). 한국 시간(kst)은 build_dashboard.py가 계산해 넣으므로 여기 적지 않는다. metrics[].actual은 발표 전 null, 발표 후 값을 채운다. stars(1~3)는 시장 가격 영향 순 중요도(Claude 1차 판단). 사용자가 바꾼 등급은 starRules[series]에 저장하고 같은 series의 이후 이벤트에도 적용한다.",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "macroMonths": [
     "2026-11",
     "2026-12"
@@ -707,6 +707,32 @@
         },
         "checkedOn": "2026-12-05"
       }
+    },
+    {
+      "id": "2026-12-15-hancom-nomadian-us-beta",
+      "date": "2026-12-15",
+      "time": null,
+      "tz": "KST",
+      "kind": "theme",
+      "country": "KR",
+      "stars": 1,
+      "series": "hancom-nomadian",
+      "confirmed": false,
+      "title": "한컴 AI 인력 플랫폼 '노마디안' 미국 베타 출시",
+      "frames": [
+        "AI 소프트웨어/플랫폼"
+      ],
+      "stocks": [
+        "한컴"
+      ],
+      "note": "12/08 1위 AI 소프트웨어/플랫폼 재료(한컴 에이전틱 OS 베타 출시)와 함께 한컴이 AI 인력 플랫폼 '노마디안'을 12/15 미국에서 베타 출시한다고 보도됐다. 회사 공지 원문은 확인하지 못했다.",
+      "source": {
+        "label": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261208000163"
+      },
+      "addedOn": "2026-12-08",
+      "addedFrom": "2026-12-08 스크리닝 1위 AI 소프트웨어/플랫폼",
+      "result": null
     }
   ]
 }
