@@ -1,6 +1,6 @@
 {
   "_note": "캘린더 탭 이벤트 원본. 형식·갱신 규칙은 skills/catalyst-calendar/SKILL.md. date/time은 현지 날짜·시각(tz: ET=미국 동부, KST, CET, JST, PT). 한국 시간(kst)은 build_dashboard.py가 계산해 넣으므로 여기 적지 않는다. metrics[].actual은 발표 전 null, 발표 후 값을 채운다. stars(1~3)는 시장 가격 영향 순 중요도(Claude 1차 판단). 사용자가 바꾼 등급은 starRules[series]에 저장하고 같은 series의 이후 이벤트에도 적용한다.",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "macroMonths": [
     "2026-11",
     "2026-12"
@@ -281,9 +281,9 @@
         {
           "label": "기준금리(상단)",
           "unit": "%",
-          "forecast": null,
-          "previous": null,
-          "actual": null
+          "forecast": 4.25,
+          "previous": 4.0,
+          "actual": 4.25
         }
       ],
       "note": "결정 30분 뒤 의장 기자회견. 회의 날짜는 연준 공식 달력, 발표 시각은 보조 출처 기준.",
@@ -293,7 +293,14 @@
       },
       "addedOn": "2026-11-24",
       "addedFrom": "월간 매크로",
-      "result": null
+      "result": {
+        "summary": "연준이 기준금리를 0.25%p 올려 4.00~4.25%로 만장일치(12대0) 인상했다(9월에 이어 올해 두 번째 인상). 시장은 95% 확률로 예상했고, 점도표의 2027년 말 금리 중간값이 4.1%→4.6%로 높아져 내년 두 차례 추가 인상을 시사했다.",
+        "source": {
+          "label": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate"
+        },
+        "checkedOn": "2026-12-10"
+      }
     },
     {
       "id": "2026-12-10-us-cpi-nov",
@@ -312,14 +319,14 @@
           "unit": "%",
           "forecast": null,
           "previous": null,
-          "actual": null
+          "actual": 3.7
         },
         {
           "label": "근원 CPI 전년비",
           "unit": "%",
-          "forecast": null,
+          "forecast": 2.9,
           "previous": null,
-          "actual": null
+          "actual": 2.9
         }
       ],
       "source": {
@@ -328,7 +335,14 @@
       },
       "addedOn": "2026-11-24",
       "addedFrom": "월간 매크로",
-      "result": null
+      "result": {
+        "summary": "11월 CPI는 에너지 가격 하락으로 전월보다 0.1% 내렸고 전년비 3.7%를 기록했다. 근원 CPI는 전월비 0.2%로 예상(0.3%)보다 낮았고 전년비 2.9%로 예상과 같았다.",
+        "source": {
+          "label": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        "checkedOn": "2026-12-10"
+      }
     },
     {
       "id": "2026-12-10-kr-expiry",
@@ -664,7 +678,7 @@
         "url": "https://www.ces.tech/"
       },
       "addedOn": "2026-11-24",
-      "addedFrom": "2026-11-23 스크리닝 1위 로봇 · 2026-11-24 스크리닝 2위 로봇(삼성전자 CES 2027 휴머노이드 첫 공개 보도, 삼성 공식 확정 전) · 2026-11-30 스크리닝 2위 로봇(삼성 CES 2027 휴머노이드 공개 확정 보도) · 2026-12-09 스크리닝 1위 로봇(삼성 CES 2027 휴머노이드 부품 공급망 구축 보도)",
+      "addedFrom": "2026-11-23 스크리닝 1위 로봇 · 2026-11-24 스크리닝 2위 로봇(삼성전자 CES 2027 휴머노이드 첫 공개 보도, 삼성 공식 확정 전) · 2026-11-30 스크리닝 2위 로봇(삼성 CES 2027 휴머노이드 공개 확정 보도) · 2026-12-09 스크리닝 1위 로봇(삼성 CES 2027 휴머노이드 부품 공급망 구축 보도) · 2026-12-10 스크리닝 1위 로봇(CES 2027 앞둔 대기업 휴머노이드 공급망 경쟁)",
       "result": null
     },
     {

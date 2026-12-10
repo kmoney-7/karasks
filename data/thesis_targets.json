@@ -23984,6 +23984,120 @@
      ]
     }
    ]
+  },
+  "2026-12-10": {
+   "from": "2026-11-06",
+   "to": "2026-12-10",
+   "days": 25,
+   "themes": [
+    {
+     "rank": 1,
+     "theme": "로봇",
+     "stocksToday": 9,
+     "top": [
+      {
+       "rank": 1,
+       "name": "삼현",
+       "count": 7,
+       "sumValue": 20277,
+       "avgChange": 12.3,
+       "todayChange": 24.25,
+       "todayValue": 8041
+      },
+      {
+       "rank": 2,
+       "name": "에스피지",
+       "count": 7,
+       "sumValue": 10008,
+       "avgChange": 9.12,
+       "todayChange": 7.91,
+       "todayValue": 2852
+      },
+      {
+       "rank": 3,
+       "name": "레인보우로보틱스",
+       "count": 6,
+       "sumValue": 17114,
+       "avgChange": 11.58,
+       "todayChange": 4.91,
+       "todayValue": 3689
+      }
+     ],
+     "tiedOut": []
+    },
+    {
+     "rank": 2,
+     "theme": "AI 소프트웨어/플랫폼",
+     "stocksToday": 3,
+     "top": [
+      {
+       "rank": 1,
+       "name": "삼성에스디에스",
+       "count": 2,
+       "sumValue": 10344,
+       "avgChange": 6.95,
+       "todayChange": 6.83,
+       "todayValue": 4969
+      },
+      {
+       "rank": 2,
+       "name": "LG씨엔에스",
+       "count": 2,
+       "sumValue": 5182,
+       "avgChange": 4.44,
+       "todayChange": 4.45,
+       "todayValue": 2797
+      },
+      {
+       "rank": 3,
+       "name": "매드업",
+       "count": 1,
+       "sumValue": 992,
+       "avgChange": 16.88,
+       "todayChange": 16.88,
+       "todayValue": 992
+      }
+     ],
+     "tiedOut": []
+    },
+    {
+     "rank": 3,
+     "theme": "보안주(정보)",
+     "stocksToday": 4,
+     "top": [
+      {
+       "rank": 1,
+       "name": "지니언스",
+       "count": 6,
+       "sumValue": 19864,
+       "avgChange": 16.81,
+       "todayChange": 8.22,
+       "todayValue": 4401
+      },
+      {
+       "rank": 2,
+       "name": "안랩",
+       "count": 5,
+       "sumValue": 20840,
+       "avgChange": 12.69,
+       "todayChange": 10.45,
+       "todayValue": 2098
+      },
+      {
+       "rank": 3,
+       "name": "한국정보통신",
+       "count": 2,
+       "sumValue": 2263,
+       "avgChange": 10.65,
+       "todayChange": 14.83,
+       "todayValue": 1475
+      }
+     ],
+     "tiedOut": [
+      "에스투더블유"
+     ]
+    }
+   ]
   }
  }
 }
