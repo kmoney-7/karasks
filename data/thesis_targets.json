@@ -322,6 +322,10 @@
    "ticker": "0161M0",
    "market": "KOSDAQ"
   },
+  "네오오토": {
+   "ticker": "212560",
+   "market": "KOSDAQ"
+  },
   "넥스틸": {
    "ticker": "092790",
    "market": "KOSPI"
@@ -1314,6 +1318,10 @@
    "ticker": "003350",
    "market": "KOSPI"
   },
+  "한라캐스트": {
+   "ticker": "125490",
+   "market": "KOSDAQ"
+  },
   "한미반도체": {
    "ticker": "042700",
    "market": "KOSPI"
@@ -1461,6 +1469,10 @@
   "화신": {
    "ticker": "010690",
    "market": "KOSPI"
+  },
+  "화신정공": {
+   "ticker": "126640",
+   "market": "KOSDAQ"
   },
   "효성중공업": {
    "ticker": "298040",
@@ -24096,6 +24108,102 @@
      "tiedOut": [
       "에스투더블유"
      ]
+    }
+   ]
+  },
+  "2026-12-11": {
+   "from": "2026-11-09",
+   "to": "2026-12-11",
+   "days": 25,
+   "themes": [
+    {
+     "rank": 1,
+     "theme": "신규상장(IPO)",
+     "stocksToday": 1,
+     "top": [
+      {
+       "rank": 1,
+       "name": "엔키화이트햇",
+       "count": 1,
+       "sumValue": 13078,
+       "avgChange": 239.39,
+       "todayChange": 239.39,
+       "todayValue": 13078
+      }
+     ],
+     "tiedOut": []
+    },
+    {
+     "rank": 2,
+     "theme": "로봇",
+     "stocksToday": 8,
+     "top": [
+      {
+       "rank": 1,
+       "name": "로보티즈",
+       "count": 6,
+       "sumValue": 12374,
+       "avgChange": 8.55,
+       "todayChange": 2.66,
+       "todayValue": 1279
+      },
+      {
+       "rank": 2,
+       "name": "빅웨이브로보틱스",
+       "count": 6,
+       "sumValue": 7838,
+       "avgChange": 12.25,
+       "todayChange": 8.05,
+       "todayValue": 2319
+      },
+      {
+       "rank": 3,
+       "name": "한라캐스트",
+       "count": 2,
+       "sumValue": 3947,
+       "avgChange": 12.97,
+       "todayChange": 2.41,
+       "todayValue": 1780
+      }
+     ],
+     "tiedOut": [
+      "한국피아이엠"
+     ]
+    },
+    {
+     "rank": 3,
+     "theme": "자동차 대표주/자동차부품",
+     "stocksToday": 3,
+     "top": [
+      {
+       "rank": 1,
+       "name": "한라캐스트",
+       "count": 1,
+       "sumValue": 1780,
+       "avgChange": 2.41,
+       "todayChange": 2.41,
+       "todayValue": 1780
+      },
+      {
+       "rank": 2,
+       "name": "화신정공",
+       "count": 1,
+       "sumValue": 824,
+       "avgChange": 19.57,
+       "todayChange": 19.57,
+       "todayValue": 824
+      },
+      {
+       "rank": 3,
+       "name": "네오오토",
+       "count": 1,
+       "sumValue": 331,
+       "avgChange": 5.69,
+       "todayChange": 5.69,
+       "todayValue": 331
+      }
+     ],
+     "tiedOut": []
     }
    ]
   }
